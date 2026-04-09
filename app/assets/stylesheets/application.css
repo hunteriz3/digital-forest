@@ -1,0 +1,84 @@
+@import "variables";
+@import "bootstrap";
+
+/* override bootstrap defaults using custom CSS variables */
+/* bootstrap itself is precompiled and doesn't reference the vars, so we
+   re-declare key rules after the import. */
+
+h1 { font-size: var(--bs-h1-font-size); }
+h2 { font-size: var(--bs-h2-font-size); }
+h3 { font-size: var(--bs-h3-font-size); }
+h4 { font-size: var(--bs-h4-font-size); }
+h5 { font-size: var(--bs-h5-font-size); }
+h6 { font-size: var(--bs-h6-font-size); }
+
+body {
+  font-family: var(--bs-body-font-family);
+  font-size: var(--bs-body-font-size);
+  font-weight: var(--bs-body-font-weight);
+  line-height: var(--bs-body-line-height);
+  color: var(--bs-body-color);
+}
+
+
+/* push only the wrapped word a bit to the left by giving it right margin */
+.ticket-space {
+  display: inline-block;
+  margin-right: 0rem;     /* small gap before the button; adjust as needed */
+}
+
+/* when we use a placeholder button for layout it should take up space but not show */
+.invisible {
+  visibility: hidden !important;
+  width: 4rem;
+}
+
+/* hero block positioned in the bottom quarter of the viewport */
+.hero {
+  /* avoid absolute positioning so subsequent content flows below */
+  margin-top: 50vh;      /* pushes element down without removing from flow */
+  text-align: center;
+  max-width: 1500px;
+}
+
+/* if you still want the hero centered horizontally you can rely on
+   the container's auto margins rather than absolute/transform */
+
+.text {
+  position: center;          /* three quarters down from the top */
+  text-align: center;
+  max-width: 1200px;
+  margin-top: 7vh;
+}
+
+.sipka {
+  position: center;          /* three quarters down from the top */
+  text-align: center;
+  max-width: 1200px;
+  margin-top: 5vh;
+  transform: rotate(90deg);
+}
+
+/* button style for primary call-to-action elements */
+.call-to-action {
+  display: inline-block;
+  padding: 0;                     /* only show the text itself */
+  font-size: 8rem;
+  font-family: "Rock 3D", cursive;
+  font-weight: 700;
+  color: var(--bs-secondary);
+  background-color: transparent;
+  border: none;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+.call-to-action:hover,
+.call-to-action:focus {
+  color: darken(var(--bs-secondary), 10%);
+}
+.call-to-action:active {
+  color: darken(var(--bs-secondary), 15%);
+}
+

@@ -1,0 +1,78 @@
+:root {
+  /* hlavní brand barvy */
+  --bs-primary: #00FF26;
+  --bs-secondary: #98FDA7;
+  --bs-success: #198754;
+  --bs-info: #0dcaf0;
+  --bs-warning: #ffc107;
+  --bs-danger: #dc3545;
+
+  /* body text - font */
+  --bs-body-font-family: "Cutive Mono", monospace;
+  --bs-body-font-size: 1.5rem;
+  --bs-body-font-weight: 400;
+  --bs-body-line-height: 1.5;
+  --bs-body-color: #00FF26 ;
+
+  /* všechny headings */
+  --bs-headings-font-family: "Rock 3D", cursive;
+
+  --bs-h1-font-size: 8rem;
+  --bs-h2-font-size: 8rem;
+  --bs-h3-font-size: 1.75rem;
+  --bs-h4-font-size: 1.5rem;
+  --bs-h5-font-size: 1.25rem;
+  --bs-h6-font-size: 1rem;
+
+    /* header styling */
+  --bs-header-color: #00FF26;
+  --bs-header-font-family: "Rock 3D", cursive;
+  --bs-header-font-size: 1.5rem;
+  --bs-header-font-weight: 700;
+  --bs-header-background: transparent;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--bs-headings-font-family);
+}
+
+nav.header {
+  color: var(--bs-header-color);
+  font-family: var(--bs-header-font-family);
+  font-size: var(--bs-header-font-size);
+  font-weight: var(--bs-header-font-weight);
+  background-color: var(--bs-header-background);
+}
+
+nav.header .navbar-brand,
+nav.header .nav-link {
+  color: var(--bs-header-color) !important;
+}
+
+/* enlarge the brand text and push it flush left */
+nav.header .navbar-brand {
+  font-size: 3rem; /* bigger than default */
+  margin-left: 0;       /* override any container padding */
+  padding-left: 0;      /* ensure no internal offset */
+}
+
+/* make the brand and links sit on a semi-transparent block for readability */
+nav.header .navbar-brand,
+nav.header .nav-link {
+  background-color: rgba(0, 0, 0, 0.45);
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+}
+
+nav.header .navbar-brand:hover,
+nav.header .nav-link:hover {
+  color: var(--bs-header-color) !important;
+}
+
+footer {
+  font-size: 1rem;
+}
+
+footer .footer-title {
+  font-size: 1.5rem;
+}
